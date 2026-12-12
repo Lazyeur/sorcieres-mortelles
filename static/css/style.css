@@ -65,6 +65,10 @@ aside li{margin:0 0 1rem}
 .fiche figure{margin:0 0 1.5rem}
 .fiche figure img{margin:0 0 .4rem}
 .fiche figcaption{opacity:.7;font-size:.85em}
+.galerie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start;margin:0 0 1.5rem}
+.galerie figure{margin:0}
+.galerie a{display:block}
+.galerie img{margin:0 0 .4rem}
 .fiche p{margin:0 0 1.2em}
 .fiche h3{font:400 1.5em/1.2 var(--sans);margin:1.8em 0 .6em}
 .fiche blockquote{margin:1.5em 0;padding-left:1em;border-left:2px solid var(--menthe);font-style:italic}

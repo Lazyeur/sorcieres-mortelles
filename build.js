@@ -29,16 +29,24 @@ function inl(s) {
     .replace(/\*(.+?)\*/g, "<em>$1</em>")
     .replace(/~~(.+?)~~/g, "<del>$1</del>");
 }
+// Image, avec légende facultative entre guillemets : ![description](/img/x.jpg "Légende © Artiste")
+const IMAGE = /^!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^)\s]+)(?:\s+"([^"]*)")?\)$/;
+function image(m, lien) {
+  let img = `<img src="${esc(m[2])}" alt="${esc(m[1])}" loading="lazy">`;
+  if (lien) img = `<a href="${esc(m[2])}">${img}</a>`;
+  return m[3] ? `<figure>${img}<figcaption>${inl(m[3])}</figcaption></figure>` : lien ? `<figure>${img}</figure>` : img;
+}
 function corps(x) {
   return (x || "").trim().split(/\r?\n\s*\r?\n/).filter(Boolean).map(b => {
     b = b.trim(); let m;
     if (b.startsWith("## ")) return `<h3>${inl(b.slice(3))}</h3>`;
     if (b.startsWith("> ")) return `<blockquote>${b.split(/\r?\n/).map(l => inl(l.replace(/^>\s?/, ""))).join("<br>")}</blockquote>`;
-    // Image, avec légende facultative entre guillemets : ![description](/img/x.jpg "Légende © Artiste")
-    if ((m = b.match(/^!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^)\s]+)(?:\s+"([^"]*)")?\)$/))) {
-      const img = `<img src="${esc(m[2])}" alt="${esc(m[1])}" loading="lazy">`;
-      return m[3] ? `<figure>${img}<figcaption>${inl(m[3])}</figcaption></figure>` : img;
-    }
+    if ((m = b.match(IMAGE))) return image(m);
+    // Galerie : plusieurs images à la suite, une par ligne, sans ligne vide entre elles.
+    // Chaque image ouvre sa version en grand.
+    const lignes = b.split(/\r?\n/).map(l => l.trim());
+    if (lignes.length > 1 && lignes.every(l => IMAGE.test(l)))
+      return `<div class="galerie">${lignes.map(l => image(l.match(IMAGE), true)).join("")}</div>`;
     if (/^Q\s*:/.test(b)) return `<p class="q">${inl(b.replace(/^Q\s*:\s*/, ""))}</p>`;
     if (/^R\s*:/.test(b)) return `<p>${inl(b.replace(/^R\s*:\s*/, ""))}</p>`;
     return `<p>${inl(b).replace(/\r?\n/g, "<br>")}</p>`;
