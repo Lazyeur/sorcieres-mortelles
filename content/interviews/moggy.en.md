@@ -60,7 +60,7 @@ Q: The final question: which artist would you recommend to our readers?
 
 R: Hard to pick one person in particular, so I’ll suggest a few fellow photographers I find absurdly good.
 
-R: First, the boss, [@rastagraphe](https://www.instagram.com/rastagraphe/): he’s a technical monster, and for a while now he’s chosen to shoot only on film. The risk is 100% rewarded!
+R: First, the boss, [@rastagraphe_974](https://www.instagram.com/rastagraphe_974/): he’s a technical monster, and for a while now he’s chosen to shoot only on film. The risk is 100% rewarded!
 
 R: Next, [@svertrev](https://www.instagram.com/svertrev/), for his unconditional love of the mountains and the very deep style he manages to develop. I hope this guy ends up making it.
 

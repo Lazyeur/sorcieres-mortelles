@@ -60,7 +60,7 @@ Q: La question de la fin : quel artiste conseillerais-tu à nos lecteur·ices ?
 
 R: Difficile de choisir une personne en particulier, du coup je vais proposer quelques collègues photographes que je trouve absurdement forts.
 
-R: Premièrement, le boss, [@rastagraphe](https://www.instagram.com/rastagraphe/) : c’est un monstre technique, et depuis quelque temps, il a choisi de ne shooter qu’en argentique. Le risque est 100 % récompensé !
+R: Premièrement, le boss, [@rastagraphe_974](https://www.instagram.com/rastagraphe_974/) : c’est un monstre technique, et depuis quelque temps, il a choisi de ne shooter qu’en argentique. Le risque est 100 % récompensé !
 
 R: Ensuite, [@svertrev](https://www.instagram.com/svertrev/), pour son amour inconditionnel de la montagne et ce style très *deep* qu’il réussit à développer. J’espère que ce gars-là finira par percer.
 
